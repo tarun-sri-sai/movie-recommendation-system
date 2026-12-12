@@ -1,2 +1,5 @@
 .env*
 !.env*.example
+
+# Always ignore the git folder
+.git
