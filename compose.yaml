@@ -1,8 +1,6 @@
 services:
   api:
-    build:
-      context: .
-      dockerfile: Dockerfile
+    image: ghcr.io/tarun-sri-sai/movie-recommendation-system:latest
     ports:
       - "80:80"
     volumes:
